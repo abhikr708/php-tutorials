@@ -1,0 +1,21 @@
+An index in SQL is a database object that improves the speed of data retrieval operations on a table at the cost of additional storage and maintenance overhead. It works like an index in a book, allowing the database to locate rows more quickly without scanning the entire table.
+
+Key Points About SQL Indexes:
+Purpose: Speeds up SELECT queries and WHERE clauses by reducing the amount of data the database needs to scan.
+Types of Indexes:
+Clustered Index: Sorts and stores the data rows in the table based on the key values. A table can have only one clustered index.
+Non-Clustered Index: Creates a separate structure from the table data, with pointers to the actual rows. A table can have multiple non-clustered indexes.
+Unique Index: Ensures that all values in the indexed column(s) are unique.
+Composite Index: An index on multiple columns.
+Full-Text Index: Used for full-text searches in large text fields.
+Syntax:
+
+Copy the code
+-- Create an index
+CREATE INDEX index_name ON table_name (column1, column2, ...);
+
+-- Create a unique index
+CREATE UNIQUE INDEX index_name ON table_name (column1);
+
+-- Drop an index
+DROP INDEX index_name ON table_name;

@@ -1,0 +1,28 @@
+SQL injection is a type of cybersecurity vulnerability that allows an attacker to interfere with the queries that an application makes 
+to its database.It happens when untrusted input is inserted directly into a SQL query without proper validation or escaping.
+
+🧨 What Happens in an SQL Injection?
+If a web application takes user input and inserts it directly into a SQL query, an attacker can manipulate that input to:
+
+Access unauthorized data
+Modify or delete data
+Execute administrative operations
+Bypass authentication
+Crash the database
+🧾 Example of Vulnerable Code:
+
+If someone enters:
+
+' OR '1'='1
+The query becomes:
+
+
+This returns all users, bypassing login checks.
+
+🛡️ How to Prevent SQL Injection:
+Use Prepared Statements (with parameterized queries)
+
+Validate and sanitize input
+Use ORM frameworks (like Eloquent, Hibernate)
+Limit database permissions
+Regularly update and patch software
